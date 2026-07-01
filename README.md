@@ -233,7 +233,7 @@ erDiagram
 
 - PostgreSQL 14 or higher
 - pgAdmin 4 (optional, for visual query plans)
-- ~200MB free disk space
+
 
 ### Setup Instructions
 
@@ -265,7 +265,7 @@ psql -U postgres -d olist_ecommerce -f SQL/09_queries.sql
 psql -U postgres -d olist_ecommerce -f SQL/10_optimization.sql
 ```
 
-> **Note:** Update the CSV file paths in `SQL/04_import_data.sql` to match your system before running step 4.
+
 
 ---
 
@@ -321,31 +321,9 @@ psql -U postgres -d olist_ecommerce -f SQL/10_optimization.sql
 
 ---
 
-## 📸 Screenshots to Capture
 
-See [`Screenshots/screenshots_guide.md`](Screenshots/screenshots_guide.md) for a detailed list of 19 screenshots to capture for your portfolio, including:
 
-- Schema diagram and table properties
-- EXPLAIN ANALYZE visual query plans (before/after)
-- Index usage statistics
-- Monitoring dashboard output
-- Stored procedure execution
 
----
-
-## 📄 Resume Bullet Points
-
-Use these bullet points on your resume to describe this project:
-
-> - Designed and implemented a normalized PostgreSQL database schema for a 100K+ order e-commerce dataset with 9 tables, foreign keys, and CHECK constraints
-> - Achieved up to **20x query performance improvement** by implementing B-tree, Hash, Composite, Partial, Covering, and Functional indexes with EXPLAIN ANALYZE validation
-> - Developed 32 advanced SQL queries covering CTEs, recursive CTEs, window functions (ROW_NUMBER, RANK, NTILE, LAG/LEAD), LATERAL JOINs, and GROUPING SETS
-> - Built PL/pgSQL stored procedures for RFM customer segmentation, automated monthly reporting, and data archival workflows
-> - Implemented database triggers for audit logging, payment validation, and deletion protection
-> - Configured PostgreSQL monitoring using pg_stat_activity, pg_stat_user_tables, and pg_locks for proactive performance management
-> - Created automated backup/restore scripts using pg_dump and pg_restore with 7-day retention policies
-
----
 
 ## 📜 License
 
